@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Roboto+Condensed:wght@300;700&display=swap");
+
+.landing-page {
+  min-height: 100vh;
+  background: #ce2829;
+  overflow-x: hidden;
+}
+
+.landing-hero {
+  position: relative;
+  min-height: 100vh;
+}
+
+.landing-bg {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center 78%;
+  display: block;
+}
+
+.landing-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  color: #fff;
+  padding-top: 64px;
+}
+
+.landing-logo {
+  width: 320px;
+  max-width: 88%;
+}
+
+.landing-overlay h1 {
+  margin: 32px 0 24px;
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 300;
+  font-size: clamp(2.4rem, 6vw, 5.2rem);
+  line-height: 1.05;
+  max-width: 900px;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+}
+
+.landing-overlay button {
+  border: none;
+  border-radius: 999px;
+  background: #fdc913;
+  color: #292929;
+  font-family: "Barlow", sans-serif;
+  width: 260px;
+  height: 72px;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+@media (min-width: 769px) {
+  .landing-bg {
+    object-position: center 45%;
+  }
+
+  .landing-overlay {
+    padding-top: 50px;
+  }
+
+  .landing-logo {
+    width: 260px;
+  }
+
+  .landing-overlay h1 {
+    margin: 24px 0 30px;
+    max-width: 680px;
+    font-size: clamp(3.5rem, 4.35vw, 5.05rem);
+    line-height: 1.08;
+    letter-spacing: 0.02em;
+  }
+
+  .landing-overlay button {
+    width: 194px;
+    height: 56px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+}
+
+@media (max-width: 768px) {
+  .landing-bg {
+    object-position: center 88%;
+  }
+
+  .landing-overlay {
+    padding-top: 72px;
+  }
+
+  .landing-overlay h1 {
+    margin: 28px 0 18px;
+    max-width: 260px;
+    font-size: 3.7rem;
+    line-height: 1.04;
+    letter-spacing: 0.01em;
+  }
+
+  .landing-overlay button {
+    width: 170px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+}
+
+@media (max-width: 480px) {
+  .landing-overlay {
+    padding-top: 68px;
+  }
+
+  .landing-logo {
+    width: 236px;
+  }
+
+  .landing-overlay h1 {
+    max-width: 226px;
+    margin-top: 28px;
+    font-size: 3.45rem;
+    line-height: 1.03;
+  }
+
+  .landing-overlay button {
+    margin-top: 4px;
+  }
+}
